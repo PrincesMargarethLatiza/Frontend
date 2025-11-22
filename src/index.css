@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+.header-style{
+  @apply bg-blue-200 border-b-1 border-b-blue-600 shadow-blue-100 shadow-xl sticky z-0 top-0 mb-10 pt-3;
+}
+
+.name{
+  @apply p-5 flex justify-end text-2xl pr-5 text-blue-800 font-semibold animate-pulse;
+}
+
+.input-style{
+  @apply border-1 mt-5 p-5 rounded-2xl bg-blue-100 m-2 grid grid-rows-3 mx-10 ; 
+}
+
+.label-style{
+  @apply mt-5 font-bold font-sans text-blue-500 mx-10;
+}
+
+.list-style{
+  @apply  ml-10 text-blue-700 font-medium  rounded-lg p-2 hover:bg-blue-700  ;
+}
+
+.h3{
+  @apply text-center text-blue-800 text-xl mt-5 ;
+}
+
+.form-style-title{
+  @apply text-center text-3xl font-bold text-blue-700 mb-5 ;
+}
+
+.btn{
+  @apply rounded-xl bg-blue-500 text-white font-bold p-2 mt-5 mx-10 hover:bg-blue-700;
+}
+
+.form-style{
+  @apply bg-blue-200 p-10 h-120 w-100 rounded-xl shadow-blue-300 shadow-lg justify-center ml-30 gap-30;
+}
